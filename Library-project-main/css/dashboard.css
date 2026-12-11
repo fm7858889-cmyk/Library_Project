@@ -1,0 +1,475 @@
+ 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background-color: #ffffff;
+  color: #2c2620;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 45px;
+  color: #2c2620;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  background: #d9a441;
+  margin: 12px auto 0;
+  border-radius: 5px;
+}
+
+/* ===== header ===== */
+.header {
+  background-color: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.navbar {
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  padding: 18px 25px !important;
+  flex-wrap: nowrap !important;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: #2c2620;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-links {
+  display: flex !important;
+  gap: 30px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  align-items: center !important;
+  flex-direction: row !important;
+}
+
+.nav-links a {
+  color: #4a4038;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 8px 5px;
+  transition: color 0.3s;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #d9a441;
+  border-bottom: 2px solid #d9a441;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #2c2620;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* ===== bannar ===== */
+.hero {
+  background: linear-gradient(rgba(20, 15, 10, 0.6), rgba(20, 15, 10, 0.7)),
+    url('../images/photo_2026-07-31_23-16-18.jpg') center/cover no-repeat;
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  padding: 40px 20px;
+}
+
+.hero-content h1 {
+  font-size: 2.8rem;
+  font-weight: 900;
+  margin-bottom: 18px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto 30px;
+  color: #f0e9dd;
+}
+
+.search-box {
+  display: flex;
+  max-width: 500px;
+  margin: 0 auto 25px;
+  background: #fff;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 14px 20px;
+  font-family: 'Cairo', sans-serif;
+  font-size: 0.95rem;
+  color: #2c2620;
+}
+
+.search-box button {
+  border: none;
+  background-color: #d9a441;
+  color: #2c2620;
+  font-weight: 700;
+  padding: 0 28px;
+  cursor: pointer;
+  font-family: 'Cairo', sans-serif;
+  transition: background 0.3s;
+}
+
+.search-box button:hover {
+  background-color: #c78f2f;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: 700;
+  transition: transform 0.25s, box-shadow 0.25s;
+  display: inline-block;
+}
+
+.btn-primary {
+  background-color: #d9a441;
+  color: #2c2620;
+}
+
+.btn-secondary {
+  border: 2px solid #f3e5c8;
+  color: #f3e5c8;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* ===== قسم ليه تختارنا ===== */
+.features {
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 0 20px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.feature-card {
+  background: #fdf9f2;
+  border-radius: 15px;
+  padding: 35px 20px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(217, 164, 65, 0.2);
+}
+
+.feature-icon {
+  font-size: 2.2rem;
+  margin-bottom: 18px;
+  color: #d9a441;
+}
+
+.feature-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 10px;
+  color: #2c2620;
+}
+
+.feature-card p {
+  font-size: 0.9rem;
+  color: #7a6e5f;
+}
+
+/* ===== قسم التصنيفات ===== */
+.categories {
+  background-color: #fdf9f2;
+  padding: 80px 20px;
+}
+
+.categories-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 25px;
+}
+ .category-card {
+  background: #fff;
+  border: 1px solid #eee0c8;
+  border-radius: 15px;
+  padding: 30px 15px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.category-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(217, 164, 65, 0.25);
+  border-color: #d9a441;
+}
+
+.category-icon {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+  color: #d9a441;
+}
+
+.category-card h3 {
+  font-size: 1.1rem;
+  color: #2c2620;
+}
+
+/* ===== قسم الكتب ===== */
+.books {
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 0 20px;
+}
+
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+
+.book-card {
+  background: #fff;
+  border: 1px solid #f0e6d2;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  padding: 25px 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  transition: transform 0.3s;
+}
+
+.book-card:hover {
+  transform: translateY(-6px);
+}
+
+.book-cover {
+  font-size: 3.2rem;
+  margin-bottom: 15px;
+  color: #d9a441;
+}
+
+.book-card h4 {
+  font-size: 1rem;
+  color: #2c2620;
+  margin-bottom: 5px;
+}
+
+.book-author {
+  font-size: 0.85rem;
+  color: #8a7f70;
+  margin-bottom: 8px;
+}
+
+.book-rating {
+  font-size: 0.85rem;
+  color: #d9a441;
+  font-weight: 700;
+}
+
+/* ===== قسم الدعوة للانضمام ===== */
+.join-cta {
+  background: linear-gradient(135deg, #2c2620, #4a3f34);
+  color: #fff;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.join-cta h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.join-cta p {
+  color: #d8cfc0;
+  margin-bottom: 30px;
+  font-size: 1.05rem;
+}
+
+/* ===== الفوتر ===== */
+.footer {
+  background-color: #1e1913;
+  color: #f0e9dd;
+  padding: 50px 20px 20px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.footer-about, .footer-links, .footer-contact {
+  min-width: 200px;
+}
+
+.footer h3, .footer h4 {
+  margin-bottom: 15px;
+  color: #d9a441;
+}
+
+.footer-links ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a:hover {
+  color: #d9a441;
+}
+
+.footer-contact p {
+  margin-bottom: 6px;
+  color: #d8cfc0;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #3a322a;
+  font-size: 0.9rem;
+  color: #a89a86;
+}
+
+/* ===== التجاوب مع الشاشات الصغيرة ===== */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background-color: #ffffff;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    padding: 20px;
+    gap: 15px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .search-box {
+    flex-direction: column;
+    border-radius: 15px;
+  }
+
+  .search-box button {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #333;
+  }
+
+  .navbar .nav-links {
+    position: fixed;
+    top: 0;
+    right: -260px;
+    width: 240px;
+    height: 100vh;
+    background: #fff;
+    flex-direction: column;
+    padding: 70px 20px 20px;
+    box-shadow: -4px 0 12px rgba(0,0,0,0.15);
+    transition: right 0.3s ease;
+    z-index: 1000;
+    display: flex;
+    gap: 15px;
+  }
+
+  .navbar .nav-links.show {
+    right: 0;
+  }
+
+  .navbar .nav-links li a {
+    font-size: 1.1rem;
+    display: block;
+    padding: 8px 0;
+  }
+}
+
+@media (min-width: 769px) {
+  .menu-toggle {
+    display: none;
+  }
+}
+       
+      
